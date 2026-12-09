@@ -1,0 +1,94 @@
+{
+  "publisher": "halthelobster",
+  "selectedVersion": "3.1.0",
+  "registryURL": "https://clawhub.ai/halthelobster/skills/proactive-agent",
+  "sourceManifestSHA256": "07e59df2928b622a3ef82ce8d1495df8b9cde9900d1485b22f022045168696d9",
+  "sourceArchiveSha256": "a8bc3c8122c0e28bf2f8ae8749738061aa84ea71816b0bb4e73a602b4cba1a7d",
+  "sourceVersionMetadataSha256": "4b36485d5dfb3fb6c6a9f665c477d6dadb7822954b3110299e71adbcf52a3746",
+  "files": [
+    {
+      "custodyRelativePath": "vendor/clawhub/proactive-agent/3.1.0/skills/proactive-agent/SKILL-v2.3-backup.md",
+      "bytes": 20156,
+      "sha256": "44bc35db30b536f8254906b8d2f65d366d046a372e801fbd542b30529de892e2",
+      "gitBlobSHA1": "2d76aed2239c11e9f86ecc93c6d0b938cc01554f"
+    },
+    {
+      "custodyRelativePath": "vendor/clawhub/proactive-agent/3.1.0/skills/proactive-agent/SKILL-v3-draft.md",
+      "bytes": 16960,
+      "sha256": "5a61dae55820c670d23de61500aa48956b7a1b20c3f01cdc7e596b51fd854c03",
+      "gitBlobSHA1": "03182aeb8fc0ce1a866db0dcae20256fca9681c5"
+    },
+    {
+      "custodyRelativePath": "vendor/clawhub/proactive-agent/3.1.0/skills/proactive-agent/SKILL.md",
+      "bytes": 20883,
+      "sha256": "571521d9f6f38b3ec9f073d7bdec47170a35e9c78556954ac7f0f860ab12873b",
+      "gitBlobSHA1": "31286cdfd773c382ce4e7cc393f241eaf5c28ad6"
+    },
+    {
+      "custodyRelativePath": "vendor/clawhub/proactive-agent/3.1.0/skills/proactive-agent/assets/AGENTS.md",
+      "bytes": 3860,
+      "sha256": "f771f02d7ca86961c32afa1d62a2a39dbf7bd4994d2f2a59371818dad752edd1",
+      "gitBlobSHA1": "36ca2d532411e88416b63ee251a09cc6f2af3a31"
+    },
+    {
+      "custodyRelativePath": "vendor/clawhub/proactive-agent/3.1.0/skills/proactive-agent/assets/HEARTBEAT.md",
+      "bytes": 2939,
+      "sha256": "0412eed7f74c4171a46389d2084ce453612af5ebd5f5cd53b1b37ef44182c277",
+      "gitBlobSHA1": "90812386ba75cbd9069fbb08a1abab0a0adf288e"
+    },
+    {
+      "custodyRelativePath": "vendor/clawhub/proactive-agent/3.1.0/skills/proactive-agent/assets/MEMORY.md",
+      "bytes": 836,
+      "sha256": "44153b7be3fb08d12f7cb4d8488b07fe9829b677f2103a5b372d83b64a96dbe7",
+      "gitBlobSHA1": "849f7f735f9faba96973ac82c236db9c8944af44"
+    },
+    {
+      "custodyRelativePath": "vendor/clawhub/proactive-agent/3.1.0/skills/proactive-agent/assets/ONBOARDING.md",
+      "bytes": 2423,
+      "sha256": "3227d5131537f1942c039c991aaa120d20b600001d94b6cfd92c6c54b545ca25",
+      "gitBlobSHA1": "efffe50a6c0672cde5b3a34278ce991d02e9c003"
+    },
+    {
+      "custodyRelativePath": "vendor/clawhub/proactive-agent/3.1.0/skills/proactive-agent/assets/SOUL.md",
+      "bytes": 1431,
+      "sha256": "25bfe585259fa09e70e843964bfa159a2ddb02bbaced14ba4c7ce845e8f61a7b",
+      "gitBlobSHA1": "138bd9bea42673c6a5257f86d3d1bc6a946114b2"
+    },
+    {
+      "custodyRelativePath": "vendor/clawhub/proactive-agent/3.1.0/skills/proactive-agent/assets/TOOLS.md",
+      "bytes": 1044,
+      "sha256": "8801752bfd4e0efe0f05b04785766e32d61218d4571afe36d0833539e6ea94ba",
+      "gitBlobSHA1": "a7a642cc2712b297a2be79f5263c1e198f7fa5ab"
+    },
+    {
+      "custodyRelativePath": "vendor/clawhub/proactive-agent/3.1.0/skills/proactive-agent/assets/USER.md",
+      "bytes": 926,
+      "sha256": "2d9649f7975bc332d343cf2a2b0809cb5c361ac0002e1e42e6030b09b3f2b261",
+      "gitBlobSHA1": "9d8051ecdf79b4621b1cad9a5785e3138eb5a5d0"
+    },
+    {
+      "custodyRelativePath": "vendor/clawhub/proactive-agent/3.1.0/skills/proactive-agent/references/onboarding-flow.md",
+      "bytes": 4078,
+      "sha256": "d6ca324a7819a10183b13965abeefe91de5f854f46288c4b8216fe3d246168e1",
+      "gitBlobSHA1": "199b294551174cf75fe564bf6e8f0bd76ec6679e"
+    },
+    {
+      "custodyRelativePath": "vendor/clawhub/proactive-agent/3.1.0/skills/proactive-agent/references/security-patterns.md",
+      "bytes": 3034,
+      "sha256": "0e2024a6e11d48add2ce5c820e79cf048dc656a8e0458ff7acf4419881a0ab63",
+      "gitBlobSHA1": "2344be2bc45f0f066ab3fae6fc6eec1fb2482ff8"
+    },
+    {
+      "custodyRelativePath": "vendor/clawhub/proactive-agent/3.1.0/skills/proactive-agent/scripts/security-audit.sh",
+      "bytes": 4110,
+      "sha256": "68c2669f4c11d3a7a930b8fee07029b51dcf98902841e46e286c0772fc9ca429",
+      "gitBlobSHA1": "a0ebc55edf2e1cb89c8fa141614f9f56a54647a1"
+    },
+    {
+      "custodyRelativePath": "vendor/clawhub/proactive-agent/3.1.0/skills/proactive-agent/skill-card.md",
+      "bytes": 2868,
+      "sha256": "add90e604f470ec24170a9f307756e046a35cc8d04bbfb97a2555fc9bc00adac",
+      "gitBlobSHA1": "709e1220176cd22f7b65432587d9333a574cd979"
+    }
+  ]
+}
